@@ -1,0 +1,56 @@
+id,name,city,lat,lon,visit_hours,price_egp,open,tags
+giza_pyramids,Giza Pyramids & Sphinx,Giza,29.9792,31.1342,3.0,700,08:00-17:00,history; pyramids; iconic
+great_pyramid_inside,Inside the Great Pyramid,Giza,29.9792,31.1342,0.75,1500,08:00-16:00,history; pyramids
+gem,Grand Egyptian Museum,Giza,29.9946,31.1196,4.0,1200,09:00-18:00,history; museum; tutankhamun
+saqqara,Saqqara (Step Pyramid of Djoser),Giza,29.8713,31.2165,2.5,600,08:00-17:00,history; pyramids; tombs
+dahshur,Dahshur (Bent & Red Pyramids),Giza,29.808,31.206,1.5,300,08:00-16:00,history; pyramids
+egyptian_museum,Egyptian Museum (Tahrir),Cairo,30.0478,31.2336,2.5,550,09:00-17:00,history; museum
+nmec,National Museum of Egyptian Civilization,Cairo,30.0081,31.248,2.0,500,09:00-17:00,history; museum; mummies
+citadel,Saladin Citadel & Muhammad Ali Mosque,Cairo,30.0287,31.2599,2.0,550,08:00-17:00,islamic; history; views
+khan_el_khalili,Khan el-Khalili Bazaar,Cairo,30.0477,31.2623,2.0,0,10:00-23:00,shopping; culture; food
+al_muizz,Al-Muizz Street,Cairo,30.05,31.2617,1.5,0,all day,islamic; architecture; culture
+coptic_cairo,"Coptic Cairo (Hanging Church, Ben Ezra)",Cairo,30.0054,31.2302,2.0,0,09:00-16:00,religious; history; culture
+al_azhar_park,Al-Azhar Park,Cairo,30.041,31.265,1.5,50,09:00-23:00,nature; views; relax
+cairo_tower,Cairo Tower,Cairo,30.0459,31.2243,1.0,350,09:00-00:00,views
+qaitbay,Citadel of Qaitbay,Alexandria,31.214,29.8856,1.5,300,09:00-17:00,history; sea; views
+bibliotheca,Bibliotheca Alexandrina,Alexandria,31.2089,29.9092,2.0,200,10:00-19:00,museum; culture
+kom_el_shoqafa,Catacombs of Kom el Shoqafa,Alexandria,31.1784,29.893,1.0,300,09:00-17:00,history; tombs
+montaza,Montaza Palace Gardens,Alexandria,31.2886,30.016,2.0,50,08:00-22:00,nature; sea; relax
+alex_corniche,Alexandria Corniche & seafood,Alexandria,31.205,29.916,1.5,0,all day,food; sea; relax
+karnak,Karnak Temple Complex,Luxor,25.7188,32.6573,3.0,600,06:00-17:30,history; temples; iconic
+luxor_temple,Luxor Temple,Luxor,25.6995,32.6391,1.5,500,06:00-21:00,history; temples; night
+luxor_museum,Luxor Museum,Luxor,25.7073,32.644,1.5,300,09:00-21:00,history; museum
+valley_kings,Valley of the Kings,Luxor,25.7402,32.6014,3.0,750,06:00-17:00,history; tombs; iconic
+hatshepsut,Temple of Hatshepsut,Luxor,25.738,32.6065,1.5,440,06:00-17:00,history; temples
+colossi_memnon,Colossi of Memnon,Luxor,25.7206,32.6105,0.5,0,all day,history
+medinet_habu,Medinet Habu,Luxor,25.7195,32.6007,1.5,300,06:00-17:00,history; temples
+luxor_balloon,Hot-air balloon over the West Bank,Luxor,25.73,32.61,3.0,5000,sunrise,adventure; views
+philae,Philae Temple,Aswan,24.0255,32.8844,2.0,550,07:00-16:00,history; temples; iconic
+unfinished_obelisk,Unfinished Obelisk,Aswan,24.0773,32.8962,0.75,200,07:00-17:00,history
+high_dam,Aswan High Dam,Aswan,23.9707,32.878,0.5,100,07:00-17:00,engineering; views
+nubian_village,Nubian Village (Gharb Soheil),Aswan,24.065,32.87,3.0,0,all day,culture; food; relax
+felucca_aswan,Sunset felucca sail,Aswan,24.089,32.888,1.5,750,all day,nile; relax
+elephantine,Elephantine Island & Nilometer,Aswan,24.087,32.887,1.5,200,08:00-17:00,history; nile
+abu_simbel,Abu Simbel Temples,Abu Simbel,22.3372,31.6258,2.5,750,05:00-18:00,history; temples; iconic
+kom_ombo,Kom Ombo Temple,Kom Ombo,24.452,32.9283,1.0,300,07:00-20:00,history; temples
+edfu,Edfu Temple of Horus,Edfu,24.9779,32.8736,1.5,450,07:00-20:00,history; temples
+giftun,Giftun Island snorkelling trip,Hurghada,27.2,33.95,7.0,1750,08:30-16:30,beach; snorkelling; sea
+hurghada_marina,Hurghada Marina,Hurghada,27.223,33.842,2.0,0,all day,food; relax; nightlife
+hurghada_diving,Two-dive day trip,Hurghada,27.23,33.85,7.0,3000,08:00-16:00,diving; sea
+el_gouna,El Gouna lagoons,El Gouna,27.394,33.678,4.0,0,all day,beach; kitesurfing; relax
+abu_dabbab,Abu Dabbab Bay (turtles),Marsa Alam,25.34,34.73,4.0,500,08:00-17:00,snorkelling; sea; wildlife
+wadi_el_gemal,Wadi el Gemal National Park,Marsa Alam,24.67,35.08,5.0,300,08:00-17:00,nature; desert
+ras_mohammed,Ras Mohammed National Park,Sharm El Sheikh,27.73,34.25,7.0,2000,08:00-17:00,diving; snorkelling; sea
+naama_bay,Naama Bay,Sharm El Sheikh,27.913,34.33,2.0,0,all day,beach; nightlife; food
+blue_hole,Blue Hole (Dahab),Dahab,28.5722,34.5372,4.0,100,08:00-17:00,snorkelling; diving; sea
+dahab_lagoon,Dahab Lagoon & seafront,Dahab,28.49,34.513,3.0,0,all day,relax; windsurfing; food
+mount_sinai,Mount Sinai sunrise hike,St. Catherine,28.539,33.975,8.0,1500,night,hiking; religious; adventure
+st_catherine,St. Catherine's Monastery,St. Catherine,28.556,33.976,1.5,0,09:00-12:00,religious; history
+coloured_canyon,Coloured Canyon,Nuweiba,28.93,34.43,4.0,1250,08:00-15:00,hiking; nature
+siwa_shali,Shali Fortress & Siwa town,Siwa,29.2032,25.5195,2.0,0,all day,history; culture; desert
+siwa_oracle,Temple of the Oracle of Amun,Siwa,29.201,25.545,1.0,100,09:00-17:00,history
+siwa_great_sand_sea,Great Sand Sea 4x4 safari,Siwa,29.1,25.4,5.0,2000,afternoon,desert; adventure
+white_desert,White Desert camping safari,Bahariya,27.3,28.0,20.0,7500,overnight,desert; adventure; camping
+wadi_el_hitan,Wadi el-Hitan (Valley of the Whales),Fayoum,29.27,30.04,2.5,300,08:00-17:00,nature; fossils; desert
+wadi_el_rayan,Wadi el-Rayan lakes & waterfalls,Fayoum,29.2,30.4,2.0,100,08:00-17:00,nature; relax
+tunis_village,Tunis Village pottery,Fayoum,29.41,30.61,1.5,0,all day,culture; shopping

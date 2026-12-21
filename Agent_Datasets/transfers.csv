@@ -1,0 +1,29 @@
+from,to,hours,usd,mode
+Cairo,Giza,1.0,5,car
+Cairo,Alexandria,3.0,10,train
+Cairo,Luxor,4.5,90,flight (or overnight sleeper train)
+Cairo,Aswan,4.5,100,flight
+Cairo,Hurghada,4.5,80,flight
+Cairo,Sharm El Sheikh,4.5,90,flight
+Cairo,Dahab,8.5,20,bus
+Cairo,Siwa,10.0,25,bus/car
+Cairo,Bahariya,5.0,15,car/bus
+Cairo,Fayoum,2.0,10,car
+Cairo,Marsa Alam,4.5,110,flight
+Giza,Alexandria,3.0,10,car
+Giza,Luxor,10.0,100,overnight sleeper train
+Giza,Fayoum,1.5,10,car
+Luxor,Aswan,3.0,15,train/car
+Luxor,Edfu,1.75,10,car
+Luxor,Hurghada,4.0,25,car/bus
+Luxor,Marsa Alam,4.5,35,car
+Aswan,Abu Simbel,3.5,25,car (convoy) or 45-min flight
+Aswan,Kom Ombo,1.0,8,car
+Aswan,Edfu,2.0,10,car
+Kom Ombo,Edfu,1.0,8,car
+Hurghada,El Gouna,0.5,5,car
+Hurghada,Marsa Alam,3.5,25,car/bus
+Sharm El Sheikh,Dahab,1.25,10,car
+Dahab,St. Catherine,2.0,15,car
+Dahab,Nuweiba,1.0,10,car
+Sharm El Sheikh,St. Catherine,3.0,20,car
